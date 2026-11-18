@@ -48,6 +48,8 @@ import { Group, Session } from '../../interfaces/conference.interfaces';
 import { ConferenceService } from '../../providers/conference.service';
 import { UserService } from '../../providers/user.service';
 import { ScheduleFilterPage } from '../schedule-filter/schedule-filter';
+import { MatriculaService } from '../../providers/matricula.service';
+import { Matricula } from '../../interfaces/matricula';
 
 @Component({
     selector: 'page-schedule',
@@ -97,6 +99,7 @@ export class SchedulePage implements OnInit {
   routerOutlet = inject(IonRouterOutlet);
   toastCtrl = inject(ToastController);
   user = inject(UserService);
+  matriculaService = inject(MatriculaService);
   config = inject(Config);
 
   // Gets a reference to the list element
@@ -112,6 +115,9 @@ export class SchedulePage implements OnInit {
   confDate: string;
   showSearchbar: boolean;
 
+  matriculas = signal<Matricula[] | null>(null);
+  carregando = signal(true);
+  
   constructor() {
     addIcons({
       search,
@@ -125,6 +131,7 @@ export class SchedulePage implements OnInit {
   }
 
   ngOnInit() {
+    this.getMatriculas();
     this.updateSchedule();
     this.ios = this.config.get('mode') === 'ios';
   }
@@ -239,4 +246,23 @@ export class SchedulePage implements OnInit {
     await loading.onWillDismiss();
     fab.close();
   }
+
+  async getMatriculas() {
+    this.carregando.set(true);
+    try {
+      const username = await this.user.getUsername();
+      if (!username) {
+        throw new Error('Usuário não autenticado');
+      }
+      const matriculas = await this.matriculaService.getMatriculas(username);
+      this.matriculas.set(matriculas);
+      console.log(matriculas);
+    } catch (error) {
+      console.error('Erro ao buscar aluno:', error);
+      this.matriculas.set(null);
+    } finally {
+      this.carregando.set(false);
+    }
+  }
+
 }
