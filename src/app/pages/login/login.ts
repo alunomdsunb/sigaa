@@ -46,8 +46,8 @@ export class LoginPage {
     this.submitted = true;
 
     if (form.valid) {
-      this.user.login(this.login.username);
-      this.router.navigateByUrl('/app/tabs/schedule');
+      this.user.login(this.login);
+//      this.router.navigateByUrl('/app/tabs/schedule');
     }
   }
 
