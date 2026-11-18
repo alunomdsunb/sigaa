@@ -1,0 +1,38 @@
+{
+    "alunos": [
+        {
+            "matricula": "242014328",
+            "nome": "RICARDO PUTTINI",
+            "ira": 4.2,
+            "status": "ativo",
+            "periodoIngresso": {
+                "ano": 2024,
+                "periodo": 1
+            },
+            "curso": {
+                "codigo": "6351",
+                "nome": "ENGENHARIA DE REDES DE COMUNICAÇÃO"
+            },
+            "curriculo": {
+                "codigo": "2"
+            }
+        },
+        {
+            "matricula": "231012345",
+            "nome": "MARIA CLAUDIA DE OLIVEIRA",
+            "ira": 4.9,
+            "status": "ativo",
+            "periodoIngresso": {
+                "ano": 2024,
+                "periodo": 1
+            },
+            "curso": {
+                "codigo": "6335",
+                "nome": "ENGENHARIA ELÉTRICA"
+            },
+            "curriculo": {
+                "codigo": "2"
+            }
+        }
+    ] 
+}

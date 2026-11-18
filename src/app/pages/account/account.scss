@@ -1,5 +1,247 @@
-img {
-  max-width: 140px;
+:host {
+  // Identidade visual da UnB
+  --unb-azul: #003366;
+  --unb-verde: #006633;
+  --unb-verde-claro: #2e9e5b;
 
-  border-radius: 50%;
+  // Tons do indicador de status (sobre o fundo azul da carteirinha)
+  --status-positivo: #5fd68a;
+  --status-alerta: #f6c453;
+  --status-negativo: #ff8a80;
+  --status-neutro: #c9d3df;
+
+  --trilha-escala: var(--ion-background-color-step-150, var(--ion-color-step-150, #e3e6ea));
+}
+
+@media (prefers-color-scheme: dark) {
+  :host {
+    --unb-azul: #0d3f70;
+    --unb-verde-claro: #4cc27c;
+  }
+}
+
+:host-context(.ion-palette-dark) {
+  --unb-azul: #0d3f70;
+  --unb-verde-claro: #4cc27c;
+}
+
+.conteudo {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* ---------- Carteirinha ---------- */
+
+.carteira {
+  position: relative;
+  overflow: hidden;
+  padding: 18px 20px 26px;
+  border-radius: 20px;
+  background: var(--unb-azul);
+  color: #fff;
+
+  // Faixa verde na base, como nos documentos institucionais da UnB
+  &::after {
+    content: '';
+    position: absolute;
+    inset: auto 0 0 0;
+    height: 6px;
+    background: var(--unb-verde);
+  }
+
+  &__topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  &__instituicao {
+    font-size: 0.85rem;
+    font-weight: 500;
+    opacity: 0.85;
+  }
+
+  &__corpo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 22px;
+  }
+
+  &__iniciais {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.35);
+    background: rgba(255, 255, 255, 0.12);
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
+
+  &__identidade {
+    min-width: 0;
+  }
+
+  &__nome {
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 700;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+
+  &__matricula {
+    margin: 6px 0 0;
+    font-size: 0.9rem;
+    opacity: 0.9;
+
+    strong {
+      font-size: 1.05rem;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.03em;
+    }
+  }
+
+  &--carregando {
+    --background: rgba(255, 255, 255, 0.25);
+    --background-rgb: 255, 255, 255;
+  }
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  font-size: 0.8rem;
+  font-weight: 600;
+
+  &::before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--cor-status);
+  }
+
+  &--positivo { --cor-status: var(--status-positivo); }
+  &--alerta   { --cor-status: var(--status-alerta); }
+  &--negativo { --cor-status: var(--status-negativo); }
+  &--neutro   { --cor-status: var(--status-neutro); }
+}
+
+/* ---------- IRA ---------- */
+
+.ira {
+  padding: 24px 4px 4px;
+
+  &__titulo {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--ion-color-medium);
+  }
+
+  &__valor {
+    margin: 4px 0 10px;
+    font-size: 2.4rem;
+    font-weight: 700;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+    color: var(--ion-text-color);
+  }
+
+  &__maximo {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--ion-color-medium);
+  }
+
+  &__escala {
+    height: 8px;
+    border-radius: 4px;
+    background: var(--trilha-escala);
+    overflow: hidden;
+  }
+
+  &__preenchimento {
+    height: 100%;
+    border-radius: 4px;
+    background: var(--unb-verde-claro);
+  }
+}
+
+/* ---------- Lista de dados ---------- */
+
+ion-list.dados {
+  margin: 20px 0 0;
+  border-radius: 16px;
+
+  ion-icon[slot='start'] {
+    color: var(--ion-color-medium);
+    margin-inline-end: 16px;
+  }
+
+  ion-label {
+    white-space: normal;
+
+    p {
+      margin-bottom: 2px;
+      font-size: 0.8rem;
+    }
+
+    h3 {
+      font-weight: 600;
+      font-size: 1rem;
+      line-height: 1.3;
+    }
+  }
+
+  ion-note {
+    font-size: 0.8rem;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* ---------- Aviso e ações ---------- */
+
+.aviso {
+  display: flex;
+  gap: 10px;
+  margin: 16px 4px 20px;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--ion-color-medium);
+
+  ion-icon {
+    flex: none;
+    margin-top: 2px;
+  }
+}
+
+.erro {
+  padding: 48px 16px;
+  text-align: center;
+
+  ion-icon {
+    font-size: 48px;
+    color: var(--ion-color-medium);
+  }
+
+  h2 {
+    margin: 12px 0 4px;
+    font-size: 1.15rem;
+  }
+
+  p {
+    margin: 0 0 20px;
+    color: var(--ion-color-medium);
+  }
 }

@@ -166,6 +166,24 @@ export class AppComponent implements OnInit {
   listenForLoginEvents() {
     window.addEventListener('user:login', () => {
       this.updateLoggedInStatus(true);
+      this.router.navigateByUrl('/account');
+    });
+
+    window.addEventListener('user:loginError', async() => {
+      this.updateLoggedInStatus(false);
+      const toast = await this.toastCtrl.create({
+        message: 'O login falhou! Verifique as informações inseridas e tente novamente.',
+        position: 'top',
+        duration: 3000
+        /*        buttons: [
+                  {
+                    role: 'cancel',
+                    text: 'Ok'
+                  }
+                ]*/
+      });
+
+      await toast.present();
     });
 
     window.addEventListener('user:signup', () => {
