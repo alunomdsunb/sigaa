@@ -10,7 +10,9 @@ import {
   IonContent,
   IonHeader,
   IonIcon,
+  IonItem,
   IonLabel,
+  IonTitle,
   IonToolbar,
 } from '@ionic/angular';
 import { addIcons } from 'ionicons';
@@ -25,6 +27,8 @@ import {
 } from 'ionicons/icons';
 import { Speaker } from '../../interfaces/conference.interfaces';
 import { ConferenceService } from '../../providers/conference.service';
+import { Matricula } from '../../interfaces/matricula';
+import { MatriculaService } from '../../providers/matricula.service';
 
 @Component({
     selector: 'page-speaker-detail',
@@ -40,16 +44,21 @@ import { ConferenceService } from '../../providers/conference.service';
         IonIcon,
         IonChip,
         IonLabel,
+        IonTitle,
+        IonItem,
         NgOptimizedImage,
     ],
     providers: [ActionSheetController]
 })
 export class SpeakerDetailPage {
   speaker = signal<Speaker | undefined>(undefined);
+  matricula = signal<Matricula | undefined>(undefined);
 
   private confService = inject(ConferenceService);
+  private matriculaService = inject(MatriculaService);
   private route = inject(ActivatedRoute);
   private actionSheetCtrl = inject(ActionSheetController);
+  carregando = signal(true);
 
   constructor() {
     addIcons({
@@ -64,17 +73,26 @@ export class SpeakerDetailPage {
   }
 
   ionViewWillEnter() {
-    this.confService.load().subscribe(data => {
-      const speakerId = this.route.snapshot.paramMap.get('speakerId');
-      if (data && data.speakers) {
-        for (const speaker of data.speakers) {
-          if (speaker && speaker.id === speakerId) {
-            this.speaker.set(speaker);
-            break;
-          }
-        }
+    this.getMatricula();
+  }
+
+  async getMatricula() {
+    this.carregando.set(true);
+    try {
+      const id = this.route.snapshot.paramMap.get('speakerId');
+      console.log(id);
+
+      if(id) {
+        const matricula = await this.matriculaService.getMatricula(id);
+        this.matricula.set(matricula);
+        console.log(matricula);
       }
-    });
+    } catch (error) {
+      console.error('Erro ao buscar matrícula:', error);
+      this.matricula.set(undefined);
+    } finally {
+      this.carregando.set(false);
+    }
   }
 
   openExternalUrl(url: string) {

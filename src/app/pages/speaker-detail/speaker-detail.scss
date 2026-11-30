@@ -4,7 +4,7 @@
 
 ion-toolbar {
   --background: transparent;
-  --color: white;
+  --color: black;
 
   position: absolute;
 
@@ -16,7 +16,7 @@ ion-toolbar {
 ion-toolbar ion-button,
 ion-toolbar ion-back-button,
 ion-toolbar ion-menu-button {
-  --color: white;
+  --color: black;
 }
 
 .speaker-background {

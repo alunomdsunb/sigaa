@@ -27,17 +27,24 @@ import {
   ToastController,
 } from '@ionic/angular';
 import {
+  calendar,
   calendarOutline,
   hammer,
   help,
   informationCircleOutline,
+  list,
+  listOutline,
   logIn,
   logOut,
   mapOutline,
   moonOutline,
+  newspaper,
+  newspaperOutline,
   peopleOutline,
   person,
   personAdd,
+  school,
+  schoolOutline,
 } from 'ionicons/icons';
 import { UserService } from './providers/user.service';
 
@@ -76,24 +83,24 @@ export class AppComponent implements OnInit {
 
   appPages = [
     {
-      title: 'Schedule',
-      url: '/app/tabs/schedule',
+      title: 'Lista de matrículas',
+      url: '/app/tabs/lista-matricula',
+      icon: 'list',
+    },
+    {
+      title: 'Grade horária',
+      url: '/app/tabs/grade-horaria',
       icon: 'calendar',
     },
     {
-      title: 'Speakers',
-      url: '/app/tabs/speakers',
-      icon: 'people',
+      title: 'Currículo',
+      url: '/app/tabs/curriculo',
+      icon: 'school',
     },
     {
-      title: 'Map',
-      url: '/app/tabs/map',
-      icon: 'map',
-    },
-    {
-      title: 'About',
-      url: '/app/tabs/about',
-      icon: 'information-circle',
+      title: 'Lista de ofertas',
+      url: '/app/tabs/lista-oferta',
+      icon: 'newspaper',
     },
   ];
   loggedIn = signal(false);
@@ -101,10 +108,17 @@ export class AppComponent implements OnInit {
 
   constructor() {
     addIcons({
+      school,
+      schoolOutline,
+      calendar,
       calendarOutline,
       peopleOutline,
       mapOutline,
+      newspaper,
+      newspaperOutline,
       informationCircleOutline,
+      list,
+      listOutline,
       person,
       help,
       logOut,
@@ -197,7 +211,7 @@ export class AppComponent implements OnInit {
 
   logout() {
     this.userService.logout().then(() => {
-      return this.router.navigateByUrl('/app/tabs/schedule');
+      return this.router.navigateByUrl('/app/tabs/lista-matricula');
     });
   }
 

@@ -48,4 +48,24 @@ export class MatriculaService {
     return Promise.reject(new Error('Aluno não encontrado'));
   }
 
+  async getMatricula(id: string): Promise<Matricula> {
+    // 1. Aguarda a Promise do RxJS resolver usando 'firstValueFrom'
+    // Isso garante que o JSON seja baixado antes de prosseguir
+    const matriculas = await firstValueFrom(this.load().pipe(map((data: MatriculaData) => data.matriculas)));
+
+    if (!matriculas) {
+      return Promise.reject(new Error('Nenhuma matrícula ou dados indisponíveis.'));
+    }
+
+    if (matriculas) {
+      for(var i = 0; i < matriculas.length; i++) {
+        if(matriculas[i].id == id) {
+          return matriculas[i];
+        }
+      }
+    }
+
+    return Promise.reject(new Error('Matrícula não encontrada'));
+  }
+
 }

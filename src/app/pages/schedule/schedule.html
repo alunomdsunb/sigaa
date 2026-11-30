@@ -1,42 +1,9 @@
 <ion-header translucent="true">
   <ion-toolbar>
-    @if (!showSearchbar) {
     <ion-buttons slot="start">
       <ion-menu-button></ion-menu-button>
     </ion-buttons>
-    } @if(ios) {
-    <ion-segment [(ngModel)]="segment" (ionChange)="updateSchedule()">
-      <ion-segment-button value="all"> All </ion-segment-button>
-      <ion-segment-button value="favorites"> Favorites </ion-segment-button>
-    </ion-segment>
-    } @if (!ios && !showSearchbar) {
-    <ion-title>Schedule</ion-title>
-    } @if (showSearchbar) {
-    <ion-searchbar
-      showCancelButton="always"
-      [(ngModel)]="queryText"
-      (ionInput)="updateSchedule()"
-      (ionCancel)="showSearchbar = false"
-      placeholder="Search"
-    ></ion-searchbar>
-    }
-    <ion-buttons slot="end">
-      @if (!ios && !showSearchbar) {
-      <ion-button (click)="showSearchbar = true">
-        <ion-icon slot="icon-only" name="search"></ion-icon>
-      </ion-button>
-      } @if (!showSearchbar) {
-      <ion-button (click)="presentFilter()">
-        @if (ios) {
-        <span>Filter</span>
-        } @else {
-        <span>
-          <ion-icon slot="icon-only" name="options"></ion-icon>
-        </span>
-        }
-      </ion-button>
-      }
-    </ion-buttons>
+    <ion-title>Matrículas 2027.1</ion-title>
   </ion-toolbar>
   @if (!ios) {
   <ion-toolbar>

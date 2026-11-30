@@ -1,43 +1,19 @@
-<ion-content class="speaker-detail">
-  <ion-header class="ion-no-border">
-    <ion-toolbar>
-      <ion-buttons slot="start">
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
         <ion-back-button defaultHref="/app/tabs/speakers"></ion-back-button>
-      </ion-buttons>
+    </ion-buttons>
+      <ion-title>{{matricula()?.id}}</ion-title>
+  </ion-toolbar>
+</ion-header>
 
-      @if (speaker(); as speaker) {
-      <ion-buttons slot="end">
-        <ion-button (click)="openContact(speaker)">
-          <ion-icon
-            slot="icon-only"
-            [ios]="'call-outline'"
-            [md]="'call-sharp'"
-          ></ion-icon>
-        </ion-button>
-        <ion-button (click)="openSpeakerShare(speaker)">
-          <ion-icon
-            slot="icon-only"
-            [ios]="'share-outline'"
-            [md]="'share-sharp'"
-          ></ion-icon>
-        </ion-button>
-      </ion-buttons>
-      }
-    </ion-toolbar>
-  </ion-header>
-
-  <div class="speaker-background">
-    <img
-      ngSrc="{{speaker()?.profilePic ?? '/assets/placeholder.jpg'}}"
-      [alt]="speaker()?.name ?? 'Speaker profile'"
-      width="70"
-      height="70"
-      priority
-    />
-    <h2>{{speaker()?.name ?? 'Loading...'}}</h2>
-  </div>
-
-  <div class="ion-padding speaker-detail">
+<ion-content>
+    <ion-item>
+      <h2>{{matricula()?.turma.disciplina.codigo}}</h2>
+      <h2>{{matricula()?.turma.disciplina.nome}}</h2>
+    </ion-item>
+</ion-content>
+  <!--div class="ion-padding speaker-detail">
     <p>
       {{speaker()?.about ?? 'Loading biography...'}} Say hello on social media!
     </p>
@@ -77,5 +53,4 @@
       </ion-chip>
     </div>
     }
-  </div>
-</ion-content>
+  </div-->

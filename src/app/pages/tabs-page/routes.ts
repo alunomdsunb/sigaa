@@ -7,6 +7,47 @@ export const TABS_ROUTES: Routes = [
     component: TabsPage,
     children: [
       {
+        path: 'lista-matricula',
+        children: [
+          {
+            path: '',
+            loadComponent: () =>
+              import('../matricula-list/matricula-list.page').then(m => m.MatriculaListPage),
+          }
+        ],
+      },
+      {
+        path: 'grade-horaria',
+        children: [
+          {
+            path: '',
+            loadComponent: () =>
+              import('../grade-horaria/grade-horaria.page').then(m => m.GradeHorariaPage),
+          }
+        ],
+      },
+      {
+        path: 'curriculo',
+        children: [
+          {
+            path: '',
+            loadComponent: () =>
+              import('../curriculo/curriculo.page').then(m => m.CurriculoPage),
+          }
+        ],
+      },
+      {
+        path: 'lista-oferta',
+        children: [
+          {
+            path: '',
+            loadComponent: () =>
+              import('../lista-oferta/lista-oferta.page').then(m => m.ListaOfertaPage),
+          }
+        ],
+      },
+/*      
+      {
         path: 'schedule',
         children: [
           {
@@ -63,9 +104,10 @@ export const TABS_ROUTES: Routes = [
           },
         ],
       },
+*/      
       {
         path: '',
-        redirectTo: '/app/tabs/schedule',
+        redirectTo: '/app/tabs/lista-matricula',
         pathMatch: 'full',
       },
     ],

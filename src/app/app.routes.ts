@@ -39,4 +39,24 @@ export const routes: Routes = [
       import('./pages/tutorial/tutorial').then(m => m.TutorialPage),
     canMatch: [checkTutorialGuard],
   },
+  {
+    path: 'matricula-list',
+    loadComponent: () => import('./pages/matricula-list/matricula-list.page').then( m => m.MatriculaListPage)
+  },
+  {
+    path: 'matricula-list',
+    loadComponent: () => import('./pages/matricula-list/matricula-list.page').then( m => m.MatriculaListPage)
+  },
+  {
+    path: 'curriculo',
+    loadComponent: () => import('./pages/curriculo/curriculo.page').then( m => m.CurriculoPage)
+  },
+  {
+    path: 'grade-horaria',
+    loadComponent: () => import('./pages/grade-horaria/grade-horaria.page').then( m => m.GradeHorariaPage)
+  },
+  {
+    path: 'lista-oferta',
+    loadComponent: () => import('./pages/lista-oferta/lista-oferta.page').then( m => m.ListaOfertaPage)
+  },
 ];

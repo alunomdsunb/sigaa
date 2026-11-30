@@ -1,4 +1,5 @@
 import { Component, OnInit, signal, ViewChild, inject } from '@angular/core';
+import { ViewWillEnter } from '@ionic/angular';
 import { Router, RouterLink } from '@angular/router';
 
 import { addIcons } from 'ionicons';
@@ -90,7 +91,7 @@ import { Matricula } from '../../interfaces/matricula';
         Config,
     ]
 })
-export class SchedulePage implements OnInit {
+export class SchedulePage implements ViewWillEnter {
   alertCtrl = inject(AlertController);
   confService = inject(ConferenceService);
   loadingCtrl = inject(LoadingController);
@@ -130,7 +131,7 @@ export class SchedulePage implements OnInit {
     });
   }
 
-  ngOnInit() {
+  ionViewWillEnter() {
     this.getMatriculas();
     this.updateSchedule();
     this.ios = this.config.get('mode') === 'ios';
