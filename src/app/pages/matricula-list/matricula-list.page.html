@@ -3,14 +3,40 @@
     <ion-buttons slot="start">
       <ion-menu-button></ion-menu-button>
     </ion-buttons>
-    <ion-title>matricula-list</ion-title>
+    <ion-title>{{ periodoLetivo }} - {{ faseMatricula }}</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
+<ion-content fullscreen="true">
   <ion-header collapse="condense">
     <ion-toolbar>
-      <ion-title size="large">matricula-list</ion-title>
+      <ion-title size="large">{{ periodoLetivo }}</ion-title>
     </ion-toolbar>
   </ion-header>
+  @if (matriculas()?.length === 0) {
+  <div class="ion-padding ion-text-center">
+    <ion-text color="medium">
+      <p>Você não possui nenhum registro de matrícula ou solicitação para o período letivo em análise.</p>
+    </ion-text>
+  </div>
+  } @else {
+    @if (viewMode === 'list') {
+    <ion-list>
+      @for (matricula of matriculas(); track matricula.id) {
+      <ion-item button (click)="abrirDetalhes(matricula)">
+        <ion-label class="ion-text-wrap">
+          <h2><strong>{{ matricula.turma.disciplina.codigo }}</strong> - {{ matricula.turma.disciplina.nome }}</h2>
+          <p>Turma: {{ matricula.turma.codigo }}</p>
+          <p>Status: <ion-text [color]="obterCorStatus(matricula.status)"><strong>{{ matricula.status }}</strong></ion-text></p>
+          @if (matricula.status === 'Indeferido') {
+          <p>
+            <ion-text color="danger">Motivo: {{ matricula.motivoIndeferimento }}</ion-text>
+          </p>
+          }
+        </ion-label>
+      </ion-item>
+      }
+    </ion-list>
+    }
+  }  
 </ion-content>
