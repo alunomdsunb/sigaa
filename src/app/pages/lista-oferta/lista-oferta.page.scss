@@ -1,0 +1,49 @@
+.filtros {
+  padding-top: 0;
+}
+
+.resultado {
+  margin: 8px 16px 0;
+  font-size: 0.85rem;
+}
+
+ion-card-title {
+  font-size: 1.05rem;
+}
+
+.info {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 6px;
+
+  ion-icon {
+    flex-shrink: 0;
+    font-size: 1.1rem;
+    margin-top: 1px;
+    color: var(--ion-color-medium);
+  }
+}
+
+.horarios {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.horario {
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  background: var(--ion-color-light);
+  color: var(--ion-color-light-contrast);
+  white-space: nowrap;
+}
+
+.rodape {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 12px;
+}

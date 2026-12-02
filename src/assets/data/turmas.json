@@ -1,0 +1,466 @@
+{
+  "turmas": [
+    {
+      "id": "2024-2-ENE0026-A",
+      "codigo": "A",
+      "disciplina": {
+        "codigo": "ENE0026",
+        "nome": "INTRODUÇÃO A ENGENHARIA DE REDES DE COMUNICAÇÃO",
+        "unidade": { "sigla": "ENE", "nome": "Departamento de Engenharia Elétrica" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 40,
+      "vagasOcupadas": 32,
+      "vagasDisponiveis": 8,
+      "horario": [
+        { "dia": "TER", "horaInicio": "14:00", "horaFim": "15:50" }
+      ]
+    },
+    {
+      "id": "2024-2-ENE0334-A",
+      "codigo": "A",
+      "disciplina": {
+        "codigo": "ENE0334",
+        "nome": "COMPUTACAO PARA ENGENHARIA",
+        "unidade": { "sigla": "ENE", "nome": "Departamento de Engenharia Elétrica" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 40,
+      "vagasOcupadas": 40,
+      "vagasDisponiveis": 0,
+      "horario": [
+        { "dia": "TER", "horaInicio": "10:00", "horaFim": "11:50" },
+        { "dia": "QUI", "horaInicio": "10:00", "horaFim": "11:50" }
+      ]
+    },
+    {
+      "id": "2024-2-IFD0171-G",
+      "codigo": "G",
+      "disciplina": {
+        "codigo": "IFD0171",
+        "nome": "FISICA 1",
+        "unidade": { "sigla": "IF", "nome": "Instituto de Física" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 60,
+      "vagasOcupadas": 51,
+      "vagasDisponiveis": 9,
+      "horario": [
+        { "dia": "SEG", "horaInicio": "08:00", "horaFim": "09:50" },
+        { "dia": "QUA", "horaInicio": "08:00", "horaFim": "09:50" }
+      ]
+    },
+    {
+      "id": "2024-2-IFD0173-A",
+      "codigo": "A",
+      "disciplina": {
+        "codigo": "IFD0173",
+        "nome": "FISICA 1 EXPERIMENTAL",
+        "unidade": { "sigla": "IF", "nome": "Instituto de Física" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 20,
+      "vagasOcupadas": 20,
+      "vagasDisponiveis": 0,
+      "horario": [
+        { "dia": "SEG", "horaInicio": "10:00", "horaFim": "11:50" }
+      ]
+    },
+    {
+      "id": "2024-2-IFD0173-F",
+      "codigo": "F",
+      "disciplina": {
+        "codigo": "IFD0173",
+        "nome": "FISICA 1 EXPERIMENTAL",
+        "unidade": { "sigla": "IF", "nome": "Instituto de Física" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 20,
+      "vagasOcupadas": 14,
+      "vagasDisponiveis": 6,
+      "horario": [
+        { "dia": "SEX", "horaInicio": "08:00", "horaFim": "09:50" }
+      ]
+    },
+    {
+      "id": "2024-2-MAT0025-C",
+      "codigo": "C",
+      "disciplina": {
+        "codigo": "MAT0025",
+        "nome": "CALCULO 1",
+        "unidade": { "sigla": "MAT", "nome": "Departamento de Matemática" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 60,
+      "vagasOcupadas": 58,
+      "vagasDisponiveis": 2,
+      "horario": [
+        { "dia": "TER", "horaInicio": "08:00", "horaFim": "09:50" },
+        { "dia": "QUI", "horaInicio": "08:00", "horaFim": "09:50" },
+        { "dia": "SEX", "horaInicio": "08:00", "horaFim": "09:50" }
+      ]
+    },
+    {
+      "id": "2024-2-MAT0025-J",
+      "codigo": "J",
+      "disciplina": {
+        "codigo": "MAT0025",
+        "nome": "CALCULO 1",
+        "unidade": { "sigla": "MAT", "nome": "Departamento de Matemática" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 60,
+      "vagasOcupadas": 47,
+      "vagasDisponiveis": 13,
+      "horario": [
+        { "dia": "SEG", "horaInicio": "14:00", "horaFim": "15:50" },
+        { "dia": "QUA", "horaInicio": "14:00", "horaFim": "15:50" },
+        { "dia": "SEX", "horaInicio": "14:00", "horaFim": "15:50" }
+      ]
+    },
+    {
+      "id": "2024-2-MAT0031-D",
+      "codigo": "D",
+      "disciplina": {
+        "codigo": "MAT0031",
+        "nome": "INTRODUCAO A ALGEBRA LINEAR",
+        "unidade": { "sigla": "MAT", "nome": "Departamento de Matemática" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 50,
+      "vagasOcupadas": 38,
+      "vagasDisponiveis": 12,
+      "horario": [
+        { "dia": "SEG", "horaInicio": "16:00", "horaFim": "17:50" },
+        { "dia": "QUA", "horaInicio": "16:00", "horaFim": "17:50" }
+      ]
+    },
+    {
+      "id": "2024-2-ENE0013-A",
+      "codigo": "A",
+      "disciplina": {
+        "codigo": "ENE0013",
+        "nome": "ALGORITMOS E ESTRUTURA DE DADOS",
+        "unidade": { "sigla": "ENE", "nome": "Departamento de Engenharia Elétrica" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 40,
+      "vagasOcupadas": 35,
+      "vagasDisponiveis": 5,
+      "horario": [
+        { "dia": "SEG", "horaInicio": "16:00", "horaFim": "17:50" },
+        { "dia": "QUA", "horaInicio": "16:00", "horaFim": "17:50" }
+      ]
+    },
+    {
+      "id": "2024-2-ENE0039-A",
+      "codigo": "A",
+      "disciplina": {
+        "codigo": "ENE0039",
+        "nome": "SISTEMAS DIGITAIS",
+        "unidade": { "sigla": "ENE", "nome": "Departamento de Engenharia Elétrica" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 40,
+      "vagasOcupadas": 40,
+      "vagasDisponiveis": 0,
+      "horario": [
+        { "dia": "TER", "horaInicio": "16:00", "horaFim": "17:50" },
+        { "dia": "QUA", "horaInicio": "10:00", "horaFim": "11:50" }
+      ]
+    },
+    {
+      "id": "2024-2-ENE0039-B",
+      "codigo": "B",
+      "disciplina": {
+        "codigo": "ENE0039",
+        "nome": "SISTEMAS DIGITAIS",
+        "unidade": { "sigla": "ENE", "nome": "Departamento de Engenharia Elétrica" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 40,
+      "vagasOcupadas": 29,
+      "vagasDisponiveis": 11,
+      "horario": [
+        { "dia": "SEG", "horaInicio": "10:00", "horaFim": "11:50" },
+        { "dia": "TER", "horaInicio": "16:00", "horaFim": "17:50" }
+      ]
+    },
+    {
+      "id": "2024-2-ENE0040-A",
+      "codigo": "A",
+      "disciplina": {
+        "codigo": "ENE0040",
+        "nome": "LABORATÓRIO DE SISTEMAS DIGITAIS",
+        "unidade": { "sigla": "ENE", "nome": "Departamento de Engenharia Elétrica" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 20,
+      "vagasOcupadas": 18,
+      "vagasDisponiveis": 2,
+      "horario": [
+        { "dia": "QUI", "horaInicio": "16:00", "horaFim": "17:50" }
+      ]
+    },
+    {
+      "id": "2024-2-ENE0040-B",
+      "codigo": "B",
+      "disciplina": {
+        "codigo": "ENE0040",
+        "nome": "LABORATÓRIO DE SISTEMAS DIGITAIS",
+        "unidade": { "sigla": "ENE", "nome": "Departamento de Engenharia Elétrica" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 20,
+      "vagasOcupadas": 12,
+      "vagasDisponiveis": 8,
+      "horario": [
+        { "dia": "SEG", "horaInicio": "10:00", "horaFim": "11:50" },
+        { "dia": "TER", "horaInicio": "16:00", "horaFim": "17:50" }
+      ]
+    },
+    {
+      "id": "2024-2-EST0023-B",
+      "codigo": "B",
+      "disciplina": {
+        "codigo": "EST0023",
+        "nome": "PROBABILIDADE E ESTATISTICA",
+        "unidade": { "sigla": "EST", "nome": "Departamento de Estatística" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 60,
+      "vagasOcupadas": 44,
+      "vagasDisponiveis": 16,
+      "horario": [
+        { "dia": "SEG", "horaInicio": "10:00", "horaFim": "11:50" },
+        { "dia": "QUA", "horaInicio": "10:00", "horaFim": "11:50" },
+        { "dia": "SEX", "horaInicio": "10:00", "horaFim": "11:50" }
+      ]
+    },
+    {
+      "id": "2024-2-EST0023-H",
+      "codigo": "H",
+      "disciplina": {
+        "codigo": "EST0023",
+        "nome": "PROBABILIDADE E ESTATISTICA",
+        "unidade": { "sigla": "EST", "nome": "Departamento de Estatística" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 60,
+      "vagasOcupadas": 60,
+      "vagasDisponiveis": 0,
+      "horario": [
+        { "dia": "SEG", "horaInicio": "14:00", "horaFim": "15:50" },
+        { "dia": "QUA", "horaInicio": "14:00", "horaFim": "15:50" },
+        { "dia": "SEX", "horaInicio": "14:00", "horaFim": "15:50" }
+      ]
+    },
+    {
+      "id": "2024-2-IFD0175-E",
+      "codigo": "E",
+      "disciplina": {
+        "codigo": "IFD0175",
+        "nome": "FISICA 2",
+        "unidade": { "sigla": "IF", "nome": "Instituto de Física" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 60,
+      "vagasOcupadas": 41,
+      "vagasDisponiveis": 19,
+      "horario": [
+        { "dia": "SEG", "horaInicio": "08:00", "horaFim": "09:50" },
+        { "dia": "QUA", "horaInicio": "08:00", "horaFim": "09:50" }
+      ]
+    },
+    {
+      "id": "2024-2-MAT0026-F",
+      "codigo": "F",
+      "disciplina": {
+        "codigo": "MAT0026",
+        "nome": "CALCULO 2",
+        "unidade": { "sigla": "MAT", "nome": "Departamento de Matemática" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 60,
+      "vagasOcupadas": 52,
+      "vagasDisponiveis": 8,
+      "horario": [
+        { "dia": "TER", "horaInicio": "08:00", "horaFim": "09:50" },
+        { "dia": "QUI", "horaInicio": "08:00", "horaFim": "09:50" },
+        { "dia": "SEX", "horaInicio": "08:00", "horaFim": "09:50" }
+      ]
+    },
+    {
+      "id": "2024-2-MAT0026-K",
+      "codigo": "K",
+      "disciplina": {
+        "codigo": "MAT0026",
+        "nome": "CALCULO 2",
+        "unidade": { "sigla": "MAT", "nome": "Departamento de Matemática" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 60,
+      "vagasOcupadas": 39,
+      "vagasDisponiveis": 21,
+      "horario": [
+        { "dia": "SEG", "horaInicio": "14:00", "horaFim": "15:50" },
+        { "dia": "QUA", "horaInicio": "14:00", "horaFim": "15:50" },
+        { "dia": "SEX", "horaInicio": "14:00", "horaFim": "15:50" }
+      ]
+    },
+    {
+      "id": "2024-2-ENE0022-A",
+      "codigo": "A",
+      "disciplina": {
+        "codigo": "ENE0022",
+        "nome": "PROJETO TRANSVERSAL EM REDES DE COMUNICAÇÃO 1",
+        "unidade": { "sigla": "ENE", "nome": "Departamento de Engenharia Elétrica" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 30,
+      "vagasOcupadas": 21,
+      "vagasDisponiveis": 9,
+      "horario": [
+        { "dia": "TER", "horaInicio": "16:00", "horaFim": "17:50" },
+        { "dia": "QUI", "horaInicio": "16:00", "horaFim": "17:50" }
+      ]
+    },
+    {
+      "id": "2024-2-ENE0056-A",
+      "codigo": "A",
+      "disciplina": {
+        "codigo": "ENE0056",
+        "nome": "SISTEMAS MICROPROCESSADOS",
+        "unidade": { "sigla": "ENE", "nome": "Departamento de Engenharia Elétrica" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 40,
+      "vagasOcupadas": 33,
+      "vagasDisponiveis": 7,
+      "horario": [
+        { "dia": "SEG", "horaInicio": "10:00", "horaFim": "11:50" },
+        { "dia": "QUA", "horaInicio": "10:00", "horaFim": "11:50" }
+      ]
+    },
+    {
+      "id": "2024-2-ENE0058-A",
+      "codigo": "A",
+      "disciplina": {
+        "codigo": "ENE0058",
+        "nome": "LABORATÓRIO DE SISTEMAS MICROPROCESSADOS",
+        "unidade": { "sigla": "ENE", "nome": "Departamento de Engenharia Elétrica" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 20,
+      "vagasOcupadas": 20,
+      "vagasDisponiveis": 0,
+      "horario": [
+        { "dia": "SEG", "horaInicio": "14:00", "horaFim": "15:50" }
+      ]
+    },
+    {
+      "id": "2024-2-ENE0067-A",
+      "codigo": "A",
+      "disciplina": {
+        "codigo": "ENE0067",
+        "nome": "SINAIS E SISTEMAS EM TEMPO CONTÍNUO",
+        "unidade": { "sigla": "ENE", "nome": "Departamento de Engenharia Elétrica" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 40,
+      "vagasOcupadas": 26,
+      "vagasDisponiveis": 14,
+      "horario": [
+        { "dia": "TER", "horaInicio": "14:00", "horaFim": "15:50" },
+        { "dia": "QUI", "horaInicio": "14:00", "horaFim": "15:50" }
+      ]
+    },
+    {
+      "id": "2024-2-ENE0274-A",
+      "codigo": "A",
+      "disciplina": {
+        "codigo": "ENE0274",
+        "nome": "FUNDAMENTOS DE REDES",
+        "unidade": { "sigla": "ENE", "nome": "Departamento de Engenharia Elétrica" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 40,
+      "vagasOcupadas": 37,
+      "vagasDisponiveis": 3,
+      "horario": [
+        { "dia": "TER", "horaInicio": "10:00", "horaFim": "11:50" },
+        { "dia": "QUI", "horaInicio": "10:00", "horaFim": "11:50" }
+      ]
+    },
+    {
+      "id": "2024-2-IFD0177-A",
+      "codigo": "A",
+      "disciplina": {
+        "codigo": "IFD0177",
+        "nome": "FISICA 2 EXPERIMENTAL",
+        "unidade": { "sigla": "IF", "nome": "Instituto de Física" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 20,
+      "vagasOcupadas": 11,
+      "vagasDisponiveis": 9,
+      "horario": [
+        { "dia": "QUI", "horaInicio": "14:00", "horaFim": "15:50" },
+        { "dia": "QUI", "horaInicio": "16:00", "horaFim": "17:50" }
+      ]
+    },
+    {
+      "id": "2024-2-IFD0177-F",
+      "codigo": "F",
+      "disciplina": {
+        "codigo": "IFD0177",
+        "nome": "FISICA 2 EXPERIMENTAL",
+        "unidade": { "sigla": "IF", "nome": "Instituto de Física" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 20,
+      "vagasOcupadas": 17,
+      "vagasDisponiveis": 3,
+      "horario": [
+        { "dia": "TER", "horaInicio": "14:00", "horaFim": "15:50" },
+        { "dia": "TER", "horaInicio": "16:00", "horaFim": "17:50" }
+      ]
+    },
+    {
+      "id": "2024-2-MAT0027-A",
+      "codigo": "A",
+      "disciplina": {
+        "codigo": "MAT0027",
+        "nome": "CALCULO 3",
+        "unidade": { "sigla": "MAT", "nome": "Departamento de Matemática" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 50,
+      "vagasOcupadas": 30,
+      "vagasDisponiveis": 20,
+      "horario": [
+        { "dia": "SEG", "horaInicio": "14:00", "horaFim": "15:50" },
+        { "dia": "QUA", "horaInicio": "14:00", "horaFim": "15:50" },
+        { "dia": "SEX", "horaInicio": "14:00", "horaFim": "15:50" }
+      ]
+    },
+    {
+      "id": "2024-2-MAT0027-B",
+      "codigo": "B",
+      "disciplina": {
+        "codigo": "MAT0027",
+        "nome": "CALCULO 3",
+        "unidade": { "sigla": "MAT", "nome": "Departamento de Matemática" }
+      },
+      "periodoLetivo": { "ano": 2024, "numero": 2 },
+      "vagasOfertadas": 50,
+      "vagasOcupadas": 45,
+      "vagasDisponiveis": 5,
+      "horario": [
+        { "dia": "TER", "horaInicio": "08:00", "horaFim": "09:50" },
+        { "dia": "QUI", "horaInicio": "08:00", "horaFim": "09:50" },
+        { "dia": "SEX", "horaInicio": "08:00", "horaFim": "09:50" }
+      ]
+    }
+  ]
+}
